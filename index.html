@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Catálogo — 28 Fotos Organizadas</title>
+  <style>
+    :root { --bg: #0f1115; --card: #171a21; --text: #f3f4f6; --muted: #9ca3af; --accent: #38bdf8; --border: #262b36; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); }
+    header { position: sticky; top: 0; z-index: 10; background: rgba(15,17,21,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); padding: 14px 18px; }
+    .wrap { max-width: 1240px; margin: 0 auto; }
+    h1 { margin: 0 0 10px; font-size: 1.2rem; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { background: var(--card); color: var(--text); border: 1px solid var(--border); padding: 8px 12px; border-radius: 999px; cursor: pointer; font-size: 0.85rem; }
+    button.active { background: var(--accent); color: #081018; border-color: var(--accent); font-weight: 700; }
+    input { background: var(--card); color: var(--text); border: 1px solid var(--border); padding: 8px 12px; border-radius: 999px; min-width: 220px; }
+    main { padding: 20px 18px 48px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+    .card img { width: 100%; aspect-ratio: 3/4; object-fit: cover; display: block; background: #101318; }
+    .body { padding: 12px; display: flex; flex-direction: column; gap: 5px; }
+    .cat { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); font-weight: 700; }
+    .title { font-size: 0.92rem; font-weight: 600; }
+    .meta { font-size: 0.78rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Catálogo Organizado (28 Fotos)</h1>
+      <div class="controls" id="filters"></div>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <div class="grid" id="grid"></div>
+    </div>
+  </main>
+  <script>
+    const CATS = ["Todas", "Shorts", "Camisas Dry-Fit", "Jaquetas Velejador", "Camisetas Streetwear", "Tricô e Listradas"];
+    let ITEMS = [];
+    let activeCat = "Todas";
+    let term = "";
+
+    const filtersEl = document.getElementById("filters");
+    const gridEl = document.getElementById("grid");
+
+    const searchInput = document.createElement("input");
+    searchInput.placeholder = "Buscar por cor, modelo ou categoria...";
+    searchInput.oninput = (e) => { term = e.target.value.toLowerCase(); render(); };
+
+    CATS.forEach(cat => {
+      const btn = document.createElement("button");
+      btn.textContent = cat;
+      btn.dataset.cat = cat;
+      btn.onclick = () => { activeCat = cat; render(); };
+      filtersEl.appendChild(btn);
+    });
+    filtersEl.appendChild(searchInput);
+
+    function render() {
+      filtersEl.querySelectorAll("button").forEach(b => b.classList.toggle("active", b.dataset.cat === activeCat));
+      const filtered = ITEMS.filter(it => {
+        const matchCat = activeCat === "Todas" || it.categoria === activeCat;
+        const matchTerm = !term || `${it.titulo} ${it.cor} ${it.categoria} ${it.detalhes}`.toLowerCase().includes(term);
+        return matchCat && matchTerm;
+      });
+      gridEl.innerHTML = filtered.map(it => `
+        <article class="card">
+          <img src="${it.img}" alt="${it.titulo}" loading="lazy" />
+          <div class="body">
+            <div class="cat">${it.categoria}</div>
+            <div class="title">${it.titulo}</div>
+            <div class="meta">${it.cor} — ${it.detalhes}</div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    fetch("catalogo.json")
+      .then(r => r.json())
+      .then(data => { ITEMS = data; render(); });
+  </script>
+</body>
+</html>

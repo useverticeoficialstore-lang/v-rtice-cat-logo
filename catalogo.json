@@ -1,0 +1,254 @@
+[
+  {
+    "id": "short-01",
+    "arquivo": "WhatsApp Image 2026-02-19 at 09.08.26.jpeg",
+    "categoria": "Shorts",
+    "titulo": "Short Malha Azul-Marinho (Puma)",
+    "cor": "Azul-marinho",
+    "detalhes": "Malha respirável, cordão preto, logo branco",
+    "img": "assets/img/short-01.jpg"
+  },
+  {
+    "id": "short-02",
+    "arquivo": "WhatsApp Image 2026-02-19 at 09.08.26 (4).jpeg",
+    "categoria": "Shorts",
+    "titulo": "Short Malha Vermelho (Nike)",
+    "cor": "Vermelho",
+    "detalhes": "Malha respirável, cordão preto, swoosh preto",
+    "img": "assets/img/short-02.jpg"
+  },
+  {
+    "id": "short-03",
+    "arquivo": "WhatsApp Image 2026-02-19 at 09.08.26 (2).jpeg",
+    "categoria": "Shorts",
+    "titulo": "Short Malha Bege/Areia (Adidas)",
+    "cor": "Bege / Areia",
+    "detalhes": "Malha respirável, cordão preto, logo preto",
+    "img": "assets/img/short-03.jpg"
+  },
+  {
+    "id": "short-04",
+    "arquivo": "WhatsApp Image 2026-02-19 at 09.08.26 (3).jpeg",
+    "categoria": "Shorts",
+    "titulo": "Short Malha Azul-Royal (Nike)",
+    "cor": "Azul-royal",
+    "detalhes": "Malha respirável, cordão azul, swoosh branco",
+    "img": "assets/img/short-04.jpg"
+  },
+  {
+    "id": "short-05",
+    "arquivo": "IMG-20250702-WA0231.jpeg",
+    "categoria": "Shorts",
+    "titulo": "Short Malha Preto (Nike)",
+    "cor": "Preto",
+    "detalhes": "Malha respirável, cordão preto, swoosh branco",
+    "img": "assets/img/short-05.jpg"
+  },
+  {
+    "id": "short-06",
+    "arquivo": "IMG-20250702-WA0227.jpeg",
+    "categoria": "Shorts",
+    "titulo": "Short Malha Azul-Noite (Nike)",
+    "cor": "Azul-marinho escuro",
+    "detalhes": "Malha respirável, cordão preto, swoosh branco",
+    "img": "assets/img/short-06.jpg"
+  },
+  {
+    "id": "short-07",
+    "arquivo": "IMG-20250702-WA0223.jpeg",
+    "categoria": "Shorts",
+    "titulo": "Short Malha Cinza/Grafite (Nike)",
+    "cor": "Cinza / Grafite",
+    "detalhes": "Malha respirável, cordão preto, swoosh branco",
+    "img": "assets/img/short-07.jpg"
+  },
+  {
+    "id": "short-08",
+    "arquivo": "IMG-20250702-WA0216.jpeg",
+    "categoria": "Shorts",
+    "titulo": "Short Malha Branco (Adidas)",
+    "cor": "Branco",
+    "detalhes": "Malha respirável, cordão preto, logo escuro",
+    "img": "assets/img/short-08.jpg"
+  },
+  {
+    "id": "dryfit-01",
+    "arquivo": "IMG-20251021-WA0020.jpeg",
+    "categoria": "Camisas Dry-Fit",
+    "titulo": "Camisa Dry-Fit Azul-Marinho / Grafite",
+    "cor": "Azul-marinho / Grafite",
+    "detalhes": "Microperfurada, painéis laterais e ombros escuros",
+    "img": "assets/img/dryfit-01.jpg"
+  },
+  {
+    "id": "dryfit-02",
+    "arquivo": "IMG-20251021-WA0012.jpeg",
+    "categoria": "Camisas Dry-Fit",
+    "titulo": "Camisa Dry-Fit Cinza / Branco",
+    "cor": "Cinza / Branco",
+    "detalhes": "Microperfurada, faixas laterais e ombros brancos",
+    "img": "assets/img/dryfit-02.jpg"
+  },
+  {
+    "id": "dryfit-03",
+    "arquivo": "IMG-20251021-WA0014.jpeg",
+    "categoria": "Camisas Dry-Fit",
+    "titulo": "Camisa Dry-Fit Azul-Petróleo / Branco",
+    "cor": "Azul-petróleo / Branco",
+    "detalhes": "Microperfurada, faixas laterais e ombros brancos",
+    "img": "assets/img/dryfit-03.jpg"
+  },
+  {
+    "id": "dryfit-04",
+    "arquivo": "IMG-20251021-WA0005.jpeg",
+    "categoria": "Camisas Dry-Fit",
+    "titulo": "Camisa Dry-Fit Branco / Preto",
+    "cor": "Branco / Preto",
+    "detalhes": "Faixas laterais e ombros pretos, swoosh contornado",
+    "img": "assets/img/dryfit-04.jpg"
+  },
+  {
+    "id": "dryfit-05",
+    "arquivo": "IMG-20251021-WA0004.jpeg",
+    "categoria": "Camisas Dry-Fit",
+    "titulo": "Camisa Dry-Fit Azul-Marinho / Branco",
+    "cor": "Azul-marinho / Branco",
+    "detalhes": "Faixas laterais e ombros brancos, swoosh contornado",
+    "img": "assets/img/dryfit-05.jpg"
+  },
+  {
+    "id": "dryfit-06",
+    "arquivo": "IMG-20251021-WA0003.jpeg",
+    "categoria": "Camisas Dry-Fit",
+    "titulo": "Camisa Dry-Fit Preto / Branco (Manequim)",
+    "cor": "Preto / Branco",
+    "detalhes": "Microperfurada, faixas laterais e ombros brancos",
+    "img": "assets/img/dryfit-06.jpg"
+  },
+  {
+    "id": "dryfit-07",
+    "arquivo": "IMG-20251021-WA0002.jpeg",
+    "categoria": "Camisas Dry-Fit",
+    "titulo": "Camisa Dry-Fit Preto / Branco (Catálogo)",
+    "cor": "Preto / Branco",
+    "detalhes": "Faixas laterais e ombros brancos, swoosh contornado",
+    "img": "assets/img/dryfit-07.jpg"
+  },
+  {
+    "id": "dryfit-08",
+    "arquivo": "IMG-20251021-WA0001.jpeg",
+    "categoria": "Camisas Dry-Fit",
+    "titulo": "Camisa Dry-Fit Branco / Preto (Estúdio)",
+    "cor": "Branco / Preto",
+    "detalhes": "Faixas laterais e ombros pretos",
+    "img": "assets/img/dryfit-08.jpg"
+  },
+  {
+    "id": "velejador-01",
+    "arquivo": "IMG_2894.jpg",
+    "categoria": "Jaquetas Velejador",
+    "titulo": "Jaqueta Velejador Cinza-Azulado",
+    "cor": "Cinza-azulado",
+    "detalhes": "Gola com lettering Hilfiger, bordado no peito, patch na manga",
+    "img": "assets/img/velejador-01.jpg"
+  },
+  {
+    "id": "velejador-02",
+    "arquivo": "IMG_2893.jpg",
+    "categoria": "Jaquetas Velejador",
+    "titulo": "Jaqueta Velejador Preto / Grafite",
+    "cor": "Preto / Grafite",
+    "detalhes": "Forro acolchoado, gola Hilfiger, punhos com botão",
+    "img": "assets/img/velejador-02.jpg"
+  },
+  {
+    "id": "velejador-03",
+    "arquivo": "IMG_2892.jpg",
+    "categoria": "Jaquetas Velejador",
+    "titulo": "Kit Jaquetas Velejador (Preto, Cinza e Off-White)",
+    "cor": "Preto, Cinza e Off-White",
+    "detalhes": "3 variações de cor com tag e gola Hilfiger",
+    "img": "assets/img/velejador-03.jpg"
+  },
+  {
+    "id": "peruana-01",
+    "arquivo": "IMG_2887.jpeg",
+    "categoria": "Camisetas Streetwear",
+    "titulo": "Trio Camisetas Jordan Costas / Peito (Preto, Branco, Vermelho)",
+    "cor": "Preto, Branco e Vermelho",
+    "detalhes": "Estampa grande nas costas e Jumpman frontal",
+    "img": "assets/img/peruana-01.jpg"
+  },
+  {
+    "id": "peruana-02",
+    "arquivo": "IMG_2886.jpeg",
+    "categoria": "Camisetas Streetwear",
+    "titulo": "Trio Camisetas Jumpman Brush (Preto, Branco, Vermelho)",
+    "cor": "Preto, Branco e Vermelho",
+    "detalhes": "Estampa pincelada Jumpman e logo na manga",
+    "img": "assets/img/peruana-02.jpg"
+  },
+  {
+    "id": "peruana-03",
+    "arquivo": "IMG_2885.jpeg",
+    "categoria": "Camisetas Streetwear",
+    "titulo": "Trio Camisetas Swoosh Lateral TM (Branco, Preto, Vermelho)",
+    "cor": "Branco, Preto e Vermelho",
+    "detalhes": "Swoosh grande lateral e detalhe TM",
+    "img": "assets/img/peruana-03.jpg"
+  },
+  {
+    "id": "trico-01",
+    "arquivo": "IMG_2883.jpeg",
+    "categoria": "Tricô e Listradas",
+    "titulo": "Camiseta Listrada Preto e Branco (Tag Zara)",
+    "cor": "Preto e Branco",
+    "detalhes": "Listras horizontais, barra e gola caneladas",
+    "img": "assets/img/trico-01.jpg"
+  },
+  {
+    "id": "trico-02",
+    "arquivo": "IMG_2882.jpg",
+    "categoria": "Tricô e Listradas",
+    "titulo": "Trio Texturizado Gola Contrastante (Preto, Branco, Cinza)",
+    "cor": "Preto, Branco e Cinza",
+    "detalhes": "Trama em relevo, gola e punhos com listras",
+    "img": "assets/img/trico-02.jpg"
+  },
+  {
+    "id": "trico-03",
+    "arquivo": "IMG_2880.jpg",
+    "categoria": "Tricô e Listradas",
+    "titulo": "Camiseta Listrada Creme e Preto (Tag Zara)",
+    "cor": "Creme e Preto",
+    "detalhes": "Listras horizontais, barra e gola caneladas",
+    "img": "assets/img/trico-03.jpg"
+  },
+  {
+    "id": "trico-04",
+    "arquivo": "IMG_2879.jpg",
+    "categoria": "Tricô e Listradas",
+    "titulo": "Trio Listradas (Preto/Branco, Creme/Preto, Marinho/Branco)",
+    "cor": "Preto, Creme e Marinho",
+    "detalhes": "Conjunto de 3 listradas com tag",
+    "img": ""
+  },
+  {
+    "id": "trico-05",
+    "arquivo": "IMG_2878.jpeg",
+    "categoria": "Tricô e Listradas",
+    "titulo": "Caneladas Vazadas (Preto, Marrom, Cinza, Marinho)",
+    "cor": "Preto, Marrom, Cinza e Marinho",
+    "detalhes": "Tricô vertical vazado com sacola",
+    "img": ""
+  },
+  {
+    "id": "trico-06",
+    "arquivo": "IMG_2881.jpg",
+    "categoria": "Tricô e Listradas",
+    "titulo": "Malhas Tricô 5 Cores (Marinho, Oliva, Preto, Terracota, Off-White)",
+    "cor": "Marinho, Oliva, Preto, Terracota e Off-White",
+    "detalhes": "Tramas variadas em relevo e canelado",
+    "img": ""
+  }
+]
